@@ -1,0 +1,19 @@
+[
+  {
+    "alert_name": "Multiple Failed SSH Logins Followed by Success",
+    "timestamp": "2026-12-28T21:14:02Z",
+    "source_ip": "185.220.101.45",
+    "dest_host": "prod-linux-02",
+    "target_user": "root",
+    "failed_attempts": 27,
+    "final_status": "Accepted"
+  },
+  {
+    "alert_name": "Encoded PowerShell Execution",
+    "timestamp": "2026-12-28T22:03:19Z",
+    "host": "WS-FIN-14",
+    "user": "j.doe",
+    "parent_process": "WINWORD.EXE",
+    "command_line": "powershell.exe -NoP -W Hidden -Enc SQBFAFgA..."
+  }
+]
